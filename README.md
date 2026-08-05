@@ -1,4 +1,4 @@
-# Task Tracker (demo monorepo)
+# Task Tracker (demo monorepo). 
 
 A small, fictive Task Tracker web app used as the **Day 3 hands-on template repo** for the GitHub Actions workshop.
 It's a Node.js/Express backend + React frontend npm-workspaces monorepo, intentionally simple, so the
